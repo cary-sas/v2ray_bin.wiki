@@ -1,1 +1,1 @@
-Welcome to the v2ray_bin wiki!
+各种一键搭载脚本
