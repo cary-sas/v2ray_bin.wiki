@@ -13,7 +13,8 @@ chmod +x shadowsocksR.sh
 ```shell
 wget --no-check-certificate https://github.com/teddysun/across/raw/master/bbr.sh && chmod +x bbr.sh && ./bbr.sh  
 ```
-
+##  Heroku 一键搭载xray脚本 ： 
+https://github.com/yeahwu/xray-heroku
  
 ##  Oracle cloud xray一键脚本 ：
 
