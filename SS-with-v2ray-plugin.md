@@ -36,5 +36,5 @@ services:
 ````
 保存后执行以下
 ````
-nohup docker-compose up &
+docker-compose up -d
 ````
