@@ -38,3 +38,8 @@ services:
 ````
 docker-compose up -d
 ````
+
+参考文献：  
+https://shingle.me/post/%E7%BB%99ss%E5%8A%A0%E4%B8%8Av2ray-plugin/  
+https://github.com/Acris/docker-shadowsocks-libev
+
