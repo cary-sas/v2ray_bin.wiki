@@ -8,3 +8,6 @@ MTG代理遵循ShadowSocks的方式，并且MTG非常的轻量，无论安装还
 
 删除安装目录  
 `rm -f /usr/local/bin/mtg /lib/systemd/system/mtg.service /etc/mtg.conf`
+
+
+### [Ref：](https://zxk.com.cn/index.php/archives/4/)
